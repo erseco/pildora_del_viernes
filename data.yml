@@ -1458,14 +1458,6 @@ pildoras:
       Y tiene acento gallego: la ha creado **Alejandro Buján, un desarrollador natural de Melide (A Coruña)**. Puedes probar una demostración interactiva en la propia web antes de instalarla.
 
   - date: '2027-02-19'
-    image: null
-    url: https://ishadeed.com/article/web-personality/
-    description: |
-      En la 💊 formativa de hoy viernes: https://ishadeed.com/article/web-personality/ **The web is losing its personality** («La web está perdiendo su personalidad») es un artículo ilustrado de **Ahmad Shadeed** sobre por qué tantas páginas creadas con IA parecen clones unas de otras.
-      Con un **ejemplo interactivo**, muestra cómo una misma plantilla sirve para una web financiera, una cafetería o una tintorería cambiando apenas los textos y los colores. Analiza patrones repetidos del *vibe coding*, como titulares con degradados, etiquetas sobre el título y fondos con manchas difusas.
-      El fenómeno no empezó con la IA: **Bootstrap y las plantillas prediseñadas** ya habían homogeneizado la web. La propuesta no es renunciar a patrones útiles, sino **diseñar desde el contenido y la identidad de cada proyecto**, con intención y criterio humano. Una lectura para debatir sobre diseño, originalidad y uso responsable de la IA.
-
-  - date: '2027-02-19'
     image: 2027-02-19.jpg
     url: https://ishadeed.com/article/web-personality/
     description: |
