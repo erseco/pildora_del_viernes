@@ -1464,3 +1464,11 @@ pildoras:
       En la 💊 formativa de hoy viernes: https://ishadeed.com/article/web-personality/ **The web is losing its personality** («La web está perdiendo su personalidad») es un artículo ilustrado de **Ahmad Shadeed** sobre por qué tantas páginas creadas con IA parecen clones unas de otras.
       Con un **ejemplo interactivo**, muestra cómo una misma plantilla sirve para una web financiera, una cafetería o una tintorería cambiando apenas los textos y los colores. Analiza patrones repetidos del *vibe coding*, como titulares con degradados, etiquetas sobre el título y fondos con manchas difusas.
       El fenómeno no empezó con la IA: **Bootstrap y las plantillas prediseñadas** ya habían homogeneizado la web. La propuesta no es renunciar a patrones útiles, sino **diseñar desde el contenido y la identidad de cada proyecto**, con intención y criterio humano. Una lectura para debatir sobre diseño, originalidad y uso responsable de la IA.
+
+  - date: '2027-02-26'
+    image: 2027-02-26.png
+    url: https://unkernel.dev/
+    description: |
+      En la 💊 formativa de hoy viernes: https://unkernel.dev/ **Unkernel** ejecuta un **kernel real de Linux compilado a WebAssembly** directamente en una pestaña del navegador. El módulo ocupa unos **3,6 MiB** y, según el proyecto, puede arrancar una consola en menos de un segundo.
+      A diferencia de los emuladores de PC completos, **el kernel se ejecuta como código WebAssembly** y los programas ARM64 de **Alpine o Debian** funcionan sin modificarse mediante emulación del espacio de usuario. Incluye ext4, red TCP/IP, gestión de memoria y herramientas como **apt, git o curl**.
+      También ofrece **almacenamiento persistente** en el navegador y gráficos con aceleración mediante WebGPU. Es un proyecto de **código abierto** de Pooya Parsa, ideal para experimentar con Linux sin instalarlo. El rendimiento y las funciones disponibles dependen del navegador y del equipo.
