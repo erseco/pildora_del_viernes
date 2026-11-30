@@ -1472,3 +1472,11 @@ pildoras:
       En la 💊 formativa de hoy viernes: https://unkernel.dev/ **Unkernel** ejecuta un **kernel real de Linux compilado a WebAssembly** directamente en una pestaña del navegador. El módulo ocupa unos **3,6 MiB** y, según el proyecto, puede arrancar una consola en menos de un segundo.
       A diferencia de los emuladores de PC completos, **el kernel se ejecuta como código WebAssembly** y los programas ARM64 de **Alpine o Debian** funcionan sin modificarse mediante emulación del espacio de usuario. Incluye ext4, red TCP/IP, gestión de memoria y herramientas como **apt, git o curl**.
       También ofrece **almacenamiento persistente** en el navegador y gráficos con aceleración mediante WebGPU. Es un proyecto de **código abierto** de Pooya Parsa, ideal para experimentar con Linux sin instalarlo. El rendimiento y las funciones disponibles dependen del navegador y del equipo.
+
+  - date: '2027-03-05'
+    image: 2027-03-05.png
+    url: https://picktests.com/
+    description: |
+      En la 💊 formativa de hoy viernes: https://picktests.com/ **Human Benchmark (PickTests)** reúne diez pruebas gratuitas de habilidad mental y agilidad con el ratón, sin necesidad de registrarse. Empiezas por curiosidad y acabas intentando superar tu propia marca.
+      Puedes medir tu **tiempo de reacción en milisegundos**, puntería, memoria numérica y de secuencias, seguimiento de objetos, percepción del tiempo, rotación mental de figuras 3D y búsqueda visual. También incluye una prueba de visión del color y el **test de Stroop**, en el que debes distinguir el color de una palabra de su significado.
+      Los resultados se guardan en tu navegador. Para comparar tus marcas, utiliza **el mismo dispositivo y las mismas condiciones**: la pantalla y el método de entrada influyen. Son juegos, no pruebas diagnósticas. Y si fallas, siempre puedes echarle la culpa al ratón.
