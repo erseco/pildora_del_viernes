@@ -22,14 +22,10 @@ jobs:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout (from workflow_run)
-        if: github.event_name == 'workflow_run'
+      - name: Checkout main
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
-      - name: Checkout (default)
-        if: github.event_name != 'workflow_run'
-        uses: actions/checkout@v4
+          ref: main
       - uses: actions/setup-python@v4
         with:
           python-version: '3.x'
