@@ -1480,3 +1480,11 @@ pildoras:
       En la 💊 formativa de hoy viernes: https://picktests.com/ **Human Benchmark (PickTests)** reúne diez pruebas gratuitas de habilidad mental y agilidad con el ratón, sin necesidad de registrarse. Empiezas por curiosidad y acabas intentando superar tu propia marca.
       Puedes medir tu **tiempo de reacción en milisegundos**, puntería, memoria numérica y de secuencias, seguimiento de objetos, percepción del tiempo, rotación mental de figuras 3D y búsqueda visual. También incluye una prueba de visión del color y el **test de Stroop**, en el que debes distinguir el color de una palabra de su significado.
       Los resultados se guardan en tu navegador. Para comparar tus marcas, utiliza **el mismo dispositivo y las mismas condiciones**: la pantalla y el método de entrada influyen. Son juegos, no pruebas diagnósticas. Y si fallas, siempre puedes echarle la culpa al ratón.
+
+  - date: '2027-03-12'
+    image: 2027-03-12.png
+    url: https://github.com/saulpw/visidata
+    description: |
+      En la 💊 formativa de hoy viernes: https://github.com/saulpw/visidata **VisiData** es una herramienta libre (GPLv3) para **explorar, analizar y transformar datos desde la terminal**, como si tuvieras una hoja de cálculo manejada con el teclado.
+      Permite abrir archivos CSV, TSV, Excel, JSON y bases de datos SQLite, ordenar y filtrar filas, buscar valores, calcular frecuencias, agrupar datos y combinar tablas. También puedes recibir datos de otros comandos mediante una tubería y exportar el resultado sin salir de la consola.
+      Está escrita en Python y funciona en **Linux, macOS y Windows mediante WSL**. Puedes instalarla con `pipx install visidata` o, en Mac, con `brew install visidata`. Para abrir un fichero, ejecuta `vd datos.csv`. Algunos formatos requieren dependencias adicionales. Ideal para trabajar con datos sin tener que abrir una hoja de cálculo gráfica.
