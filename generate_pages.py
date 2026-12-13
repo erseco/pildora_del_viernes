@@ -74,7 +74,6 @@ page_template = """<!DOCTYPE html>
             <a href="/" class="brand"><span class="brand__mark" aria-hidden="true">💊</span><span class="brand__name">Píldoras del Viernes</span></a>
             <nav class="site-nav" aria-label="Principal">
                 <a href="https://github.com/erseco/pildora_del_viernes" class="site-nav__link">GitHub</a>
-                <a href="https://github.com/erseco/pildora_del_viernes/issues/new?template=pildora.yml" class="site-nav__cta" target="_blank" rel="noopener">Sugerir píldora</a>
             </nav>
         </div>
     </header>

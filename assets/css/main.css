@@ -51,14 +51,11 @@ a:hover { color: var(--ink); }
 .brand__mark { width: 36px; height: 36px; border-radius: 10px; background: var(--accent); display: grid; place-items: center; font-size: 18px; }
 .brand__name { font-family: var(--font-display); font-weight: 800; font-size: 19px; letter-spacing: -0.02em; }
 .site-nav { margin-left: auto; display: flex; align-items: center; gap: 6px; }
-.site-nav__link, .site-nav__cta { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; text-decoration: none; font-size: 15px; white-space: nowrap; }
+.site-nav__link { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; text-decoration: none; font-size: 15px; white-space: nowrap; }
 .site-nav__link { color: var(--muted); }
 .site-nav__link:hover { background: var(--soft); color: var(--ink); }
-.site-nav__cta { background: var(--ink); color: var(--bg); font-weight: 700; }
-.site-nav__cta:hover { background: var(--accent-ink); color: #fff; }
 @media (max-width: 520px) {
     .brand__name { font-size: 17px; }
-    .site-nav__link { display: none; }
 }
 
 /* Botones */

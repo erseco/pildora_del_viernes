@@ -38,3 +38,7 @@ Puedes buscar píldoras anteriores usando el buscador en la parte superior de la
 - `data.yml`: Contiene todas las píldoras formativas
 - `images/`: Capturas de pantalla de los recursos
 - `assets/`: Archivos CSS y JavaScript
+
+## 🤝 Contribuciones
+
+Solo se aceptan propuestas de herramientas gratuitas y libres, sin fines publicitarios. Consulta las [normas de contribución](CONTRIBUTING.md) antes de abrir un issue o un pull request.

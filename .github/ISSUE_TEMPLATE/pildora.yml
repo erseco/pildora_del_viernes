@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Solo se aceptan herramientas gratuitas y libres. No se admiten herramientas de pago, propietarias ni propuestas publicitarias. El contenido publicitario será eliminado. Consulta las [normas de contribución](https://github.com/erseco/pildora_del_viernes/blob/main/CONTRIBUTING.md).
+
         Arrastra y suelta una imagen en la descripción; la acción la descargará y
         la renombrará automáticamente usando la fecha proporcionada.
   - type: input

@@ -17,6 +17,7 @@ Este documento es la fuente única de verdad para que cualquier agente (humano o
 
 Toda píldora **debe** cumplir:
 
+- [ ] **Recurso gratuito y libre, sin publicidad.** Verificar la licencia y las condiciones de uso según [CONTRIBUTING.md](CONTRIBUTING.md). No aceptar herramientas de pago, propietarias, freemium ni contenido promocional.
 - [ ] **Fecha viernes** en formato `YYYY-MM-DD`. **Evitar viernes festivos** en España (estatales y de la Comunidad Canaria, donde se publica). Festivos estatales fijos a tener siempre presentes: **1-ene, 6-ene, 1-may, 15-ago, 12-oct, 1-nov, 6-dic, 8-dic, 25-dic**, más Viernes Santo (variable). Si el viernes objetivo cae en festivo, mover al siguiente viernes laborable disponible. **Verano (julio/agosto):** no se publican píldoras — la temporada cierra a finales de junio y vuelve el primer viernes lectivo de septiembre.
 - [ ] **Imagen** asociada en `images/` con nombre exactamente `YYYY-MM-DD.<ext>` (`jpg`, `png`, `gif`, `webp`, `svg`). El valor `image:` en `data.yml` es solo el nombre del fichero (sin ruta).
 - [ ] **Enlace (`url`)** válido, accesible (HTTP 2xx) y con HTTPS siempre que el recurso lo soporte.
@@ -77,7 +78,7 @@ al formato de WhatsApp con `markdownToWhatsApp()`. Conviene saberlo al escribir 
 ## 4. Añadir una píldora — tres caminos
 
 ### 4.1. Vía issue de GitHub (recomendado para contribuciones externas)
-1. Abre un issue con la plantilla `.github/ISSUE_TEMPLATE/pildora.yml` (botón *“Sugerir nueva píldora”* en la home).
+1. Abre un issue en GitHub con la plantilla `.github/ISSUE_TEMPLATE/pildora.yml` tras consultar [CONTRIBUTING.md](CONTRIBUTING.md).
 2. Rellena **fecha**, **enlace** y **descripción** (arrastra la imagen en el textarea).
 3. Un maintainer aplica la etiqueta `píldora aceptada` → el workflow `Agregar Píldora al data.yml` (`.github/workflows/pildora.yml`) descarga la imagen, la renombra a `YYYY-MM-DD.<ext>`, añade la entrada a `data.yml` y hace commit.
 
