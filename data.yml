@@ -1488,3 +1488,11 @@ pildoras:
       En la 💊 formativa de hoy viernes: https://github.com/saulpw/visidata **VisiData** es una herramienta libre (GPLv3) para **explorar, analizar y transformar datos desde la terminal**, como si tuvieras una hoja de cálculo manejada con el teclado.
       Permite abrir archivos CSV, TSV, Excel, JSON y bases de datos SQLite, ordenar y filtrar filas, buscar valores, calcular frecuencias, agrupar datos y combinar tablas. También puedes recibir datos de otros comandos mediante una tubería y exportar el resultado sin salir de la consola.
       Está escrita en Python y funciona en **Linux, macOS y Windows mediante WSL**. Puedes instalarla con `pipx install visidata` o, en Mac, con `brew install visidata`. Para abrir un fichero, ejecuta `vd datos.csv`. Algunos formatos requieren dependencias adicionales. Ideal para trabajar con datos sin tener que abrir una hoja de cálculo gráfica.
+
+  - date: '2027-03-19'
+    image: 2027-03-19.jpg
+    url: https://schemd.johnowolabiidogun.dev/playground/
+    description: |
+      En la 💊 formativa de hoy viernes: https://schemd.johnowolabiidogun.dev/playground/ **schemd** es un motor para dibujar circuitos electrónicos a partir de texto, algo así como **el Mermaid.js de la electrónica**. En lugar de colocar y conectar componentes a mano, escribes qué elementos forman el circuito, sus posiciones y conexiones, y el motor genera un esquema vectorial en formato SVG.
+      Su editor en línea permite modificar el código y ver el resultado al instante. Admite resistencias, condensadores, fuentes, puertas lógicas y otros componentes, así como diagramas cuánticos y UML. También organiza el trazado de los cables y detecta errores en las conexiones declaradas.
+      Es **software libre con licencia MIT**, desarrollado por John Owolabi Idogun. Útil para preparar materiales de Tecnología, documentar proyectos y compartir esquemas reproducibles. No es un simulador electrónico: su función es representar los circuitos.
