@@ -1496,3 +1496,12 @@ pildoras:
       En la 💊 formativa de hoy viernes: https://schemd.johnowolabiidogun.dev/playground/ **schemd** es un motor para dibujar circuitos electrónicos a partir de texto, algo así como **el Mermaid.js de la electrónica**. En lugar de colocar y conectar componentes a mano, escribes qué elementos forman el circuito, sus posiciones y conexiones, y el motor genera un esquema vectorial en formato SVG.
       Su editor en línea permite modificar el código y ver el resultado al instante. Admite resistencias, condensadores, fuentes, puertas lógicas y otros componentes, así como diagramas cuánticos y UML. También organiza el trazado de los cables y detecta errores en las conexiones declaradas.
       Es **software libre con licencia MIT**, desarrollado por John Owolabi Idogun. Útil para preparar materiales de Tecnología, documentar proyectos y compartir esquemas reproducibles. No es un simulador electrónico: su función es representar los circuitos.
+
+  - date: '2027-04-02'
+    image: 2027-04-02.png
+    url: https://brechas.es/
+    description: |
+      En la 💊 formativa de hoy viernes: https://brechas.es/ **Brechas.es** es un registro público de **brechas de seguridad y filtraciones de datos personales en España**, creado por Miguel Ángel Durán (midudev).
+      Permite buscar empresas y organismos, filtrar por año y nivel de riesgo y consultar las fichas de cada incidente: fecha, tipos de datos afectados y fuentes públicas. No tiene las mismas consecuencias que se filtre un correo electrónico que un historial médico o los datos de una tarjeta bancaria.
+      También reúne estadísticas de la **Agencia Española de Protección de Datos (AEPD)** y permite descargarlas en CSV y JSON. Es un recurso gratuito, con código abierto bajo licencia MIT, útil para reflexionar sobre la privacidad y la ciberseguridad. **No es un registro exhaustivo ni permite saber si tus datos concretos han sido filtrados.**
+      Licencia: https://github.com/midudev/brechas.es/blob/main/LICENSE
