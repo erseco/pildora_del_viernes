@@ -1505,3 +1505,11 @@ pildoras:
       Permite buscar empresas y organismos, filtrar por año y nivel de riesgo y consultar las fichas de cada incidente: fecha, tipos de datos afectados y fuentes públicas. No tiene las mismas consecuencias que se filtre un correo electrónico que un historial médico o los datos de una tarjeta bancaria.
       También reúne estadísticas de la **Agencia Española de Protección de Datos (AEPD)** y permite descargarlas en CSV y JSON. Es un recurso gratuito, con código abierto bajo licencia MIT, útil para reflexionar sobre la privacidad y la ciberseguridad. **No es un registro exhaustivo ni permite saber si tus datos concretos han sido filtrados.**
       Licencia: https://github.com/midudev/brechas.es/blob/main/LICENSE
+
+  - date: '2027-04-09'
+    image: 2027-04-09.webp
+    url: https://csurgay.com/syggen/
+    description: |
+      En la 💊 formativa de hoy viernes: https://csurgay.com/syggen/ Este **osciloscopio virtual** simula un instrumento analógico de **dos canales con generadores de señales incorporados**, directamente desde el navegador. Puedes experimentar con todos sus mandos sin miedo a estropear nada.
+      Permite visualizar ondas sinusoidales, cuadradas y triangulares, modificar su **frecuencia, amplitud y fase**, añadir diferentes tipos de ruido e incluso visualizar señales captadas por el micrófono del equipo.
+      Para empezar, pulsa el interruptor **ON** de la esquina superior izquierda y prueba el botón **Test**. Con el modo **X-Y** puedes generar las figuras de Lissajous. Es un recurso práctico para explorar las ondas y la electrónica en las clases de Física y Tecnología. Y si te pierdes entre tantos botones, siempre puedes pulsar **Reset**.
